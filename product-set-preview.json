@@ -1,0 +1,511 @@
+[
+  {
+    "identifier": {
+      "handle": "physical-product-the-band-t-shirt"
+    },
+    "input": {
+      "title": "Physical Product “The Band” T-Shirt",
+      "handle": "physical-product-the-band-t-shirt",
+      "productOptions": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            {
+              "name": "Small"
+            },
+            {
+              "name": "Medium"
+            },
+            {
+              "name": "Large"
+            },
+            {
+              "name": "XL"
+            }
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 2,
+          "values": [
+            {
+              "name": "green"
+            },
+            {
+              "name": "gray"
+            },
+            {
+              "name": "red"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "Small"
+            },
+            {
+              "optionName": "Color",
+              "name": "green"
+            }
+          ],
+          "price": "19.99",
+          "compareAtPrice": "24.99",
+          "sku": "TheBandTShirt-SG",
+          "barcode": "ean:4006381333931; upc:036000291452",
+          "taxable": true,
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "cost": "11.00",
+            "tracked": true,
+            "requiresShipping": true
+          }
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "Small"
+            },
+            {
+              "optionName": "Color",
+              "name": "gray"
+            }
+          ],
+          "price": "19.99",
+          "compareAtPrice": "24.99",
+          "sku": "TheBandTShirt-SA",
+          "barcode": "5784397766",
+          "taxable": true,
+          "taxCode": "20010",
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "cost": "11.00",
+            "tracked": true,
+            "requiresShipping": true
+          }
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "Small"
+            },
+            {
+              "optionName": "Color",
+              "name": "red"
+            }
+          ],
+          "price": "19.99",
+          "compareAtPrice": "24.99",
+          "sku": "TheBandTShirt-SR",
+          "barcode": "5784397767",
+          "taxable": true,
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "cost": "11.00",
+            "tracked": true,
+            "requiresShipping": true
+          }
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "Medium"
+            },
+            {
+              "optionName": "Color",
+              "name": "green"
+            }
+          ],
+          "price": "19.99",
+          "compareAtPrice": "24.99",
+          "sku": "TheBandTShirt-MG",
+          "barcode": "5784397768",
+          "taxable": true,
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "cost": "11.00",
+            "tracked": true,
+            "requiresShipping": true
+          }
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "Medium"
+            },
+            {
+              "optionName": "Color",
+              "name": "gray"
+            }
+          ],
+          "price": "19.99",
+          "compareAtPrice": "24.99",
+          "sku": "TheBandTShirt-MA",
+          "barcode": "5784397769",
+          "taxable": true,
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "cost": "11.00",
+            "tracked": true,
+            "requiresShipping": true
+          }
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "Medium"
+            },
+            {
+              "optionName": "Color",
+              "name": "red"
+            }
+          ],
+          "price": "19.99",
+          "compareAtPrice": "24.99",
+          "sku": "TheBandTShirt-MR",
+          "barcode": "5784397770",
+          "taxable": true,
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "cost": "11.00",
+            "tracked": true,
+            "requiresShipping": true
+          }
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "Large"
+            },
+            {
+              "optionName": "Color",
+              "name": "green"
+            }
+          ],
+          "price": "19.99",
+          "compareAtPrice": "24.99",
+          "sku": "TheBandTShirt-LG",
+          "barcode": "5784397771",
+          "taxable": true,
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "cost": "11.00",
+            "tracked": true,
+            "requiresShipping": true
+          }
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "Large"
+            },
+            {
+              "optionName": "Color",
+              "name": "gray"
+            }
+          ],
+          "price": "19.99",
+          "compareAtPrice": "24.99",
+          "sku": "TheBandTShirt-LA",
+          "barcode": "5784397772",
+          "taxable": true,
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "cost": "11.00",
+            "tracked": true,
+            "requiresShipping": true
+          }
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "Large"
+            },
+            {
+              "optionName": "Color",
+              "name": "red"
+            }
+          ],
+          "price": "19.99",
+          "compareAtPrice": "24.99",
+          "sku": "TheBandTShirt-LR",
+          "barcode": "5784397773",
+          "taxable": true,
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "cost": "11.00",
+            "tracked": true,
+            "requiresShipping": true
+          }
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "XL"
+            },
+            {
+              "optionName": "Color",
+              "name": "green"
+            }
+          ],
+          "price": "19.99",
+          "compareAtPrice": "24.99",
+          "sku": "TheBandTShirt-XG",
+          "barcode": "5784397774",
+          "taxable": true,
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "cost": "11.00",
+            "tracked": true,
+            "requiresShipping": true
+          }
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "XL"
+            },
+            {
+              "optionName": "Color",
+              "name": "gray"
+            }
+          ],
+          "price": "19.99",
+          "compareAtPrice": "24.99",
+          "sku": "TheBandTShirt-XA",
+          "barcode": "5784397775",
+          "taxable": true,
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "cost": "11.00",
+            "tracked": true,
+            "requiresShipping": true
+          }
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "XL"
+            },
+            {
+              "optionName": "Color",
+              "name": "red"
+            }
+          ],
+          "price": "19.99",
+          "compareAtPrice": "24.99",
+          "sku": "TheBandTShirt-XR",
+          "barcode": "5784397776",
+          "taxable": true,
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "cost": "11.00",
+            "tracked": true,
+            "requiresShipping": true
+          }
+        }
+      ],
+      "descriptionHtml": "Celebrate the timeless legacy of one of rock music's most influential groups with our exclusive The Band Graphic T-Shirt. Perfect for music lovers and vintage style enthusiasts, this t-shirt features a striking graphic of The Band, capturing the essence of their iconic sound and enduring spirit.",
+      "vendor": "Harmony Threads",
+      "productType": "Graphic shirt",
+      "status": "ACTIVE",
+      "tags": [
+        "Unisex",
+        "Clothing",
+        "Men",
+        "Women",
+        "Casual",
+        "Vintage"
+      ],
+      "giftCard": false,
+      "seo": {
+        "title": "Vintage The Band Graphic T-Shirt: Iconic Rock Music Tribute Tee",
+        "description": "Celebrate the legacy of rock icons with our exclusive The Band Graphic T-Shirt. Perfect for music lovers and vintage style fans, this tee features a striking graphic of The Band, capturing their iconic sound and spirit."
+      },
+      "files": [
+        {
+          "originalSource": "https://burst.shopifycdn.com/photos/forest-hiker.jpg?width=1000",
+          "contentType": "IMAGE",
+          "alt": "Green t-shirt with The Band graphic"
+        }
+      ]
+    },
+    "warnings": [
+      "Product category is not mapped yet. Shopify requires a taxonomy category ID.",
+      "Online Store publication requires a separate publication operation.",
+      "Inventory quantities require a separate inventory operation using a Shopify location ID."
+    ]
+  },
+  {
+    "identifier": {
+      "handle": "digital-product-the-history-of-rock-music"
+    },
+    "input": {
+      "title": "Digital Product The History of Rock Music",
+      "handle": "digital-product-the-history-of-rock-music",
+      "productOptions": [
+        {
+          "name": "Format",
+          "position": 1,
+          "values": [
+            {
+              "name": "PDF"
+            },
+            {
+              "name": "Audio"
+            },
+            {
+              "name": "Kindle"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "optionValues": [
+            {
+              "optionName": "Format",
+              "name": "PDF"
+            }
+          ],
+          "price": "14.99",
+          "sku": "HRM-EBK-PDF",
+          "barcode": "isbn:978-1-4028-9462-6",
+          "taxCode": "A9277",
+          "inventoryPolicy": "CONTINUE",
+          "inventoryItem": {
+            "cost": "4.00",
+            "requiresShipping": false
+          }
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Format",
+              "name": "Audio"
+            }
+          ],
+          "price": "21.99",
+          "sku": "HRM-EBK-AUD",
+          "barcode": "isbn:978-0-306-40615-7",
+          "inventoryPolicy": "CONTINUE",
+          "inventoryItem": {
+            "cost": "8.00",
+            "requiresShipping": false
+          }
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Format",
+              "name": "Kindle"
+            }
+          ],
+          "price": "9.99",
+          "compareAtPrice": "14.99",
+          "sku": "HRM-EBK-KND",
+          "barcode": "isbn:978-1-56619-909-4",
+          "inventoryPolicy": "CONTINUE",
+          "inventoryItem": {
+            "cost": "4.00",
+            "requiresShipping": false
+          }
+        }
+      ],
+      "descriptionHtml": "Dive into the rich and electrifying world of rock music with 'The History of Rock Music: From Roots to Revolution.' This comprehensive eBook explores the origins, evolution, and cultural impact of rock music, featuring iconic artists, groundbreaking albums, and pivotal moments in music history. Perfect for music enthusiasts and historians alike. PDF, ePub, Kindle. 8 MB. English.",
+      "vendor": "Harmony Publishing",
+      "productType": "Digital book",
+      "status": "ACTIVE",
+      "tags": [
+        "Rock Music",
+        "Music History",
+        "eBook",
+        "Music Culture",
+        "Rock Bands",
+        "Music Genres"
+      ],
+      "giftCard": false,
+      "seo": {
+        "title": "The History of Rock Music eBook – From Roots to Revolution",
+        "description": "Explore the evolution of rock music with our eBook, 'The History of Rock Music.' Discover iconic artists and albums that shaped the genre. Available for download now!"
+      }
+    },
+    "warnings": [
+      "Product category is not mapped yet. Shopify requires a taxonomy category ID.",
+      "Online Store publication requires a separate publication operation."
+    ]
+  },
+  {
+    "identifier": {
+      "handle": "example-perfume"
+    },
+    "input": {
+      "title": "Example Perfume",
+      "handle": "example-perfume",
+      "productOptions": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            {
+              "name": "Premium"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "optionValues": [
+            {
+              "optionName": "Title",
+              "name": "Premium"
+            }
+          ],
+          "price": "74.99",
+          "compareAtPrice": "80",
+          "sku": "EX-PERF-MEN",
+          "taxable": true,
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "requiresShipping": true
+          }
+        }
+      ],
+      "vendor": "Acme",
+      "productType": "Perfume",
+      "status": "ACTIVE",
+      "tags": [
+        "mens perfume example"
+      ],
+      "giftCard": false,
+      "seo": {
+        "title": "Our awesome perfume",
+        "description": "A great description of your products in 320 characters or less"
+      },
+      "files": [
+        {
+          "originalSource": "https://burst.shopifycdn.com/photos/black-glass-perfume-bottle-and-spritzer.jpg?width=500",
+          "contentType": "IMAGE"
+        }
+      ]
+    },
+    "warnings": [
+      "Product category is not mapped yet. Shopify requires a taxonomy category ID."
+    ]
+  }
+]
