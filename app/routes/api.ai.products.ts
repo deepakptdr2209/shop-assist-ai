@@ -9,11 +9,7 @@ import {
   type ProductSearchInput,
 } from "../services/ai/shopify-product-search.server";
 
-interface ProductSearchRequest extends ProductSearchInput {
-  shop: string;
-}
-
-function isValidServiceToken(request: Request): boolean {
+function isAuthorized(request: Request): boolean {
   const receivedToken = request.headers.get(
     "x-shopassist-service-token",
   );
@@ -34,13 +30,9 @@ function isValidServiceToken(request: Request): boolean {
   return timingSafeEqual(received, expected);
 }
 
-function isValidShopDomain(shop: string): boolean {
-  return /^[a-z0-9][a-z0-9-]*\.myshopify\.com$/.test(shop);
-}
-
 function validateSearchInput(
   body: unknown,
-): ProductSearchRequest | null {
+): ProductSearchInput | null {
   if (
     typeof body !== "object" ||
     body === null ||
@@ -50,13 +42,6 @@ function validateSearchInput(
   }
 
   const input = body as Record<string, unknown>;
-
-  if (
-    typeof input.shop !== "string" ||
-    !isValidShopDomain(input.shop)
-  ) {
-    return null;
-  }
 
   if (
     input.searchText !== undefined &&
@@ -102,7 +87,6 @@ function validateSearchInput(
   }
 
   return {
-    shop: input.shop,
     searchText: input.searchText as string | undefined,
     productType: input.productType as string | undefined,
     vendor: input.vendor as string | undefined,
@@ -111,81 +95,62 @@ function validateSearchInput(
   };
 }
 
-export async function action({
-  request,
-}: ActionFunctionArgs) {
-  // 1. Only allow POST requests.
+export async function action({ request }: ActionFunctionArgs) {
   if (request.method !== "POST") {
     return Response.json(
-      {
-        success: false,
-        message: "Method not allowed.",
-      },
+      { success: false, message: "Method not allowed." },
       { status: 405 },
     );
   }
 
-  // 2. Authenticate the internal Python AI service.
-  if (!isValidServiceToken(request)) {
+  // 1. Authenticate the internal Python service.
+  if (!isAuthorized(request)) {
     return Response.json(
-      {
-        success: false,
-        message: "Unauthorized AI service request.",
-      },
+      { success: false, message: "Unauthorized AI service request." },
       { status: 401 },
     );
   }
 
   try {
-    // 3. Parse and validate request body.
+    // 2. Read the search criteria.
     const body: unknown = await request.json();
-
     const input = validateSearchInput(body);
 
     if (!input) {
       return Response.json(
-        {
-          success: false,
-          message: "Invalid product search request.",
-        },
+        { success: false, message: "Invalid product search request." },
         { status: 400 },
       );
     }
 
-    // 4. Retrieve the authenticated shop's offline session.
-    const { admin, session } = await unauthenticated.admin(
-      input.shop,
-    );
+    // 3. Get the fixed development store from server configuration.
+    const shopDomain = process.env.SHOPIFY_SHOP_DOMAIN;
 
-    // 5. Ensure the returned session belongs to the requested shop.
-    if (session.shop !== input.shop) {
+    if (!shopDomain) {
+      throw new Error("SHOPIFY_SHOP_DOMAIN is not configured.");
+    }
+
+    // 4. Retrieve this store's offline Shopify session.
+    const { admin, session } = await unauthenticated.admin(shopDomain);
+
+    if (session.shop !== shopDomain) {
       return Response.json(
-        {
-          success: false,
-          message: "Shop session validation failed.",
-        },
+        { success: false, message: "Shop session validation failed." },
         { status: 403 },
       );
     }
 
-    // 6. Search Shopify products.
-    const products = await searchShopifyProducts(admin, {
-      searchText: input.searchText,
-      productType: input.productType,
-      vendor: input.vendor,
-      maxPrice: input.maxPrice,
-      limit: input.limit,
-    });
+    // 5. Search real Shopify products.
+    const products = await searchShopifyProducts(admin, input);
 
-    // 7. Return normalized product data to Python.
     return Response.json({
       success: true,
-      shop: session.shop,
+      shop: shopDomain,
       count: products.length,
       products,
     });
   } catch (error) {
-    console.error("AI Shopify product search failed:", error);
+    console.error("Shopify product search failed:", error);
 
     return Response.json(
       {
@@ -193,7 +158,7 @@ export async function action({
         message:
           error instanceof Error
             ? error.message
-            : "Shopify product search failed.",
+            : "Product search failed.",
       },
       { status: 500 },
     );

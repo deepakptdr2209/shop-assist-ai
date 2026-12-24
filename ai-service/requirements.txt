@@ -3,6 +3,7 @@ uvicorn[standard]
 openai
 pydantic-settings
 python-dotenv
+httpx
 langchain>=1.0,<2.0
 langchain-openai>=1.0,<2.0
 langgraph>=1.0,<2.0
